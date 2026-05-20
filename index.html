@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market - El marketplace de productos digitales</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>Market</span>
+            </a>
+
+            <div class="search-container">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" class="search-input" placeholder="Buscar productos digitales...">
+            </div>
+
+            <div class="nav-actions">
+                <button class="icon-btn"><i data-lucide="shopping-cart"></i></button>
+                <div class="currency-selector">ARS <i data-lucide="chevron-down" style="width: 14px;"></i></div>
+                
+                <!-- If Not Logged In -->
+                <div id="auth-btns">
+                    <a href="#" class="btn-login">Ingresar</a>
+                    <a href="#" class="btn-register">Registrarse</a>
+                </div>
+
+                <!-- If Logged In (Hidden by default) -->
+                <div id="user-menu" class="user-menu-container" style="display: none;">
+                    <button class="user-profile-btn" id="userMenuBtn">
+                        <img src="https://ui-avatars.com/api/?name=Brock+Dev&background=3b82f6&color=fff" alt="Avatar" class="user-avatar-small">
+                        <span>Brockdev</span>
+                        <i data-lucide="chevron-down" style="width: 14px;"></i>
+                    </button>
+                    <div class="dropdown-menu" id="userDropdown">
+                        <div class="dropdown-header">
+                            <div class="dropdown-user-name">Brockdev</div>
+                            <div class="dropdown-user-email">brockdevy0@gmail.com</div>
+                        </div>
+                        <a href="profile.html" class="dropdown-item">
+                            <i data-lucide="user" style="width: 18px;"></i> Mi perfil
+                        </a>
+                        <a href="#" class="dropdown-item">
+                            <i data-lucide="package" style="width: 18px;"></i> Mis pedidos
+                        </a>
+                        <a href="#" class="dropdown-item">
+                            <i data-lucide="download" style="width: 18px;"></i> Descargas
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item" id="logoutBtn">
+                            <i data-lucide="log-out" style="width: 18px;"></i> Cerrar sesión
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container animate-fade-in">
+            <div class="badge-digital">
+                <i data-lucide="sparkles" style="width: 14px;"></i> PRODUCTOS 100% DIGITALES
+            </div>
+            <h1>El marketplace ideal para tus <span>productos digitales</span>.</h1>
+            <p>Encuentra plantillas, plugins, cursos y herramientas listas para descargar y usar, con entrega instantánea y soporte directo.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">
+                    <i data-lucide="compass"></i> Explorar categorías
+                </button>
+                <button class="btn-secondary">Crear cuenta gratis</button>
+            </div>
+        </section>
+
+        <section class="categories-section container">
+            <div class="section-header">
+                <div class="section-title">
+                    <i data-lucide="layout-grid"></i> Categorías
+                </div>
+                <a href="#" class="view-all">Ver todos <i data-lucide="chevron-right" style="width: 14px; vertical-align: middle;"></i></a>
+            </div>
+            
+            <div class="categories-list">
+                <div class="category-chip active">
+                    <i data-lucide="layers"></i> Todos
+                </div>
+                <div class="category-chip">
+                    📚 Cursos & Educación <span class="count">18</span>
+                </div>
+                <div class="category-chip">
+                    🔌 Plugins & Extensiones <span class="count">12</span>
+                </div>
+                <div class="category-chip">
+                    ⚡ Scripts & Automatización <span class="count">9</span>
+                </div>
+                <div class="category-chip">
+                    🛠️ Software & Herramientas <span class="count">5</span>
+                </div>
+                <div class="category-chip">
+                    🎨 Templates & Diseño <span class="count">7</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="category-cards container">
+            <div class="section-header">
+                <div class="section-title">
+                    <i data-lucide="sparkles"></i> ¿Qué puedes encontrar?
+                </div>
+                <span class="view-all">Listo para descargar</span>
+            </div>
+
+            <div class="cards-grid">
+                <article class="category-card">
+                    <div class="card-icon">📚</div>
+                    <h3>Cursos & Educación</h3>
+                    <p>Formación práctica para aprender nuevas habilidades digitales y avanzar en tus proyectos.</p>
+                </article>
+                <article class="category-card">
+                    <div class="card-icon">🔌</div>
+                    <h3>Plugins & Extensiones</h3>
+                    <p>Complementos profesionales para mejorar tu flujo de trabajo y dar más valor a tus productos.</p>
+                </article>
+                <article class="category-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Scripts & Automatización</h3>
+                    <p>Soluciones listas para automatizar tareas repetitivas y acelerar tus procesos.</p>
+                </article>
+                <article class="category-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>Templates & Diseño</h3>
+                    <p>Modelos visuales modernos para webs, apps y presentaciones profesionales.</p>
+                </article>
+                <article class="category-card">
+                    <div class="card-icon">🛠️</div>
+                    <h3>Software & Herramientas</h3>
+                    <p>Utilidades digitales fáciles de usar para potenciar tu negocio o proyecto.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

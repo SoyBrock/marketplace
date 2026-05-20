@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"></div>
+                <span>Market</span>
+            </a>
+
+            <div class="search-container">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" class="search-input" placeholder="Buscar productos digitales...">
+            </div>
+
+            <div class="nav-actions">
+                <button class="icon-btn"><i data-lucide="shopping-cart"></i></button>
+                <div class="currency-selector">ARS <i data-lucide="chevron-down" style="width: 14px;"></i></div>
+                
+                <div id="user-menu" class="user-menu-container">
+                    <button class="user-profile-btn" id="userMenuBtn">
+                        <img src="https://ui-avatars.com/api/?name=Brock+Dev&background=3b82f6&color=fff" alt="Avatar" class="user-avatar-small">
+                        <span>Brockdev</span>
+                        <i data-lucide="chevron-down" style="width: 14px;"></i>
+                    </button>
+                    <div class="dropdown-menu" id="userDropdown">
+                        <div class="dropdown-header">
+                            <div class="dropdown-user-name">Brockdev</div>
+                            <div class="dropdown-user-email">brockdevy0@gmail.com</div>
+                        </div>
+                        <a href="profile.html" class="dropdown-item">
+                            <i data-lucide="user" style="width: 18px;"></i> Mi perfil
+                        </a>
+                        <a href="#" class="dropdown-item">
+                            <i data-lucide="package" style="width: 18px;"></i> Mis pedidos
+                        </a>
+                        <a href="#" class="dropdown-item">
+                            <i data-lucide="download" style="width: 18px;"></i> Descargas
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item" id="logoutBtn">
+                            <i data-lucide="log-out" style="width: 18px;"></i> Cerrar sesión
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="profile-layout animate-fade-in">
+            <aside class="profile-sidebar">
+                <div class="profile-sidebar-user">
+                    <img src="https://ui-avatars.com/api/?name=Brock+Dev&background=3b82f6&color=fff" alt="Profile" class="profile-avatar-large">
+                    <h3>Brockdev</h3>
+                    <p style="font-size: 0.75rem; color: var(--color-text-muted);">brockdevy0@gmail.com</p>
+                    <span class="user-badge-role">USER</span>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <a href="#" class="sidebar-link active">
+                        <i data-lucide="user" style="width: 18px;"></i> Mi perfil
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <i data-lucide="shopping-bag" style="width: 18px;"></i> Mis compras
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <i data-lucide="download" style="width: 18px;"></i> Mis descargas
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <i data-lucide="star" style="width: 18px;"></i> Mis reseñas
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <i data-lucide="heart" style="width: 18px;"></i> Favoritos
+                    </a>
+                </nav>
+            </aside>
+
+            <section class="profile-content">
+                <div class="profile-form-section">
+                    <h2 class="profile-form-title">
+                        <i data-lucide="user-cog"></i> Editar perfil
+                    </h2>
+
+                    <div class="photo-edit-container">
+                        <div class="photo-preview-circle">
+                            <img src="https://ui-avatars.com/api/?name=Brock+Dev&background=3b82f6&color=fff" alt="Preview" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="file-input-wrapper">
+                            <input type="file" id="photo-upload" style="display: none;">
+                            <label for="photo-upload" style="cursor: pointer;">
+                                <strong>Foto de perfil</strong><br>
+                                <span style="font-size: 0.75rem; color: var(--color-text-muted);">Seleccionar archivo</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" class="form-input" value="Brockdev">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" value="brockdevy0@gmail.com" disabled>
+                        <p style="font-size: 0.7rem; color: #64748b; margin-top: 0.5rem;">El email no puede cambiarse por seguridad.</p>
+                    </div>
+
+                    <button class="btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.9rem;">
+                        <i data-lucide="save"></i> Guardar cambios
+                    </button>
+                </div>
+
+                <div class="google-link-card">
+                    <i data-lucide="link"></i>
+                    <div>
+                        <h4 style="font-size: 1rem; margin-bottom: 0.25rem;">Cuenta vinculada con Google</h4>
+                        <p style="font-size: 0.8125rem; color: var(--color-text-muted);">Tu cuenta usa Google OAuth y no tiene contraseña propia.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
